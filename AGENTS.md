@@ -19,15 +19,12 @@ A search map, not a setup script:
 
 - **Workspace layout** - repos on Kai's fleet check out to `~/projects/<owner>/<repo>`, so this repo's canonical home is `~/projects/coilysiren/coilysiren/`. Owner directories (`~/projects/coilysiren/`) are not repos - never clone into one directly.
 - **One host** - GitHub is canonical for every repo, and Forgejo was deleted on 2026-11-01 (COI-3075). Cross-repo issue refs in this repo are full URLs so the host is never ambiguous. A bare `#N` means this repo's tracker, and `<owner>/<repo>#<n>` is an archived Forgejo ref kept in the COI-3075 dump.
-- **Three org bays and a personal namespace** - `coilyco-flight-deck` (public builds, and the website since the org migration), `coilyco-bridge` (operator-specific control surfaces and fleet infrastructure), `coilyco-gaming` (games and game tooling), and `coilysiren`, a user account rather than an organization, holding this repo alone.
-- **Commands route through each repo's `justfile` on the fleet.** This repo declares no dev verbs, so it ships no justfile and there is nothing to build or run here. On a standalone clone, plain git and a Markdown preview are the whole toolchain.
 - **Deeper context ships as skills** - on the fleet, search `agentic-os-kai/.agents/skills/` by topic (`writing-bio-surface` holds the Resume sync list, `kai-git-workflow` the git exceptions, `tooling-repo-baseline` the fleet-management machinery behind `.agentic-os-ignore`).
 
 ## This repo, specifically
 
 - **Shape** - `README.md` is the product: the rendered profile. `docs/` holds `FEATURES.md` (the living inventory - update it in the same commit as any feature-shaped change) plus pointer stubs for content folded back into the README.
 - **Sync contract** - the README's intro paragraphs are a sync target for `Resume.md` (sync list in the `writing-bio-surface` skill). Edits to the `whoami` prose may be overwritten or propagated by that sync.
-- **Validation** - none. `.agentic-os-ignore` opts the repo out of fleet baseline management and `.pre-commit-config.yaml` is intentionally empty. Proofread by hand.
 - **Writing rules** - mobile first: no wide data tables and no layout wider than 2 columns. The two-column `What I ship` banner grid is the narrow exception. Keep code blocks under ~44 chars. Voice: she/her, no em-dashes, no semicolons in prose. Prefer durable architecture and current public work over point-in-time status snapshots.
 - **Safety** - never `--no-verify`. Opaque identifiers (tokens, tailnet IPs/FQDNs, hash suffixes) never land in tracked files. On the fleet they belong in AWS SSM.
 
