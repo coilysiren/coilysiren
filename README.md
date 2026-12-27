@@ -4,7 +4,7 @@
 
 I'm **Kai Ase Siren**, a senior platform engineer, ten-plus years in. I build the policy-bound platform layer that lets engineering teams develop, ship, and operate agentic systems safely. One open-source project carries that layer: umbra bounds what an agent can run. The Kubernetes and observability systems underneath come from the day job and the two-site homelab described further down.
 
-The throughline is developer infrastructure, and agents are its newest consumer. That has meant language-ecosystem tooling at Ruby Together, multi-cloud platforms at Textio, government infrastructure at Nava, and agent-facing observability and MCP surfaces at Kapwing.
+The throughline is developer infrastructure, and agents are its newest consumer. That has meant language-ecosystem tooling at Ruby Together, multi-cloud platforms at Textio, government infrastructure, and agent-facing observability and MCP surfaces for a production media pipeline.
 
 Outside work, I run a two-site homelab and a public game server. Both are practical testbeds for the same platform, reliability, and observability questions I work on professionally.
 
@@ -14,7 +14,7 @@ Outside work, I run a two-site homelab and a public game server. Both are practi
 
 <table>
 <tr>
-<td><a href="https://github.com/coilyco/umbra"><img src="https://coilysiren.me/images/banners/umbra.jpg" alt="umbra - occlusion for agent CLIs and APIs"></a><br><br>A least privilege layer for agent command-line tools and HTTP requests, which stay occluded until a policy file grants them. Arguments are checked before the process starts, any command you did not grant is refused, and every call lands in an append-only audit log. The plan for <a href="https://github.com/coilyco/umbra/blob/main/docs/umbra-v2.md">umbra v2</a> rebuilds it on urfave/cli v4, as v4's first real downstream.</td>
+<td><a href="https://github.com/coilyco/umbra"><img src="https://coilysiren.me/images/banners/umbra.jpg" alt="umbra - occlusion for agent CLIs and APIs"></a><br><br>A least privilege layer for agent command-line tools, HTTP requests, and MCP servers, which stay occluded until a policy file grants them. Arguments are checked before the process starts, any command you did not grant is refused, and every call lands in an append-only audit log. The plan for <a href="https://github.com/coilyco/umbra/blob/main/docs/umbra-v2.md">umbra v2</a> rebuilds it on urfave/cli v4, as v4's first real downstream.</td>
 </tr>
 </table>
 
@@ -23,7 +23,6 @@ Outside work, I run a two-site homelab and a public game server. Both are practi
 ### Infrastructure
 
 * **[agentic-os](https://github.com/coilyco/agentic-os)** - cross-platform agent operating layer with dotfiles, skills, guarded tooling, and repository validators.
-* **[agent-proxy](https://github.com/coilyco/agent-proxy)** - the observability and trajectory data plane for my agents, with OpenAI-compatible proxying. Its interfaces are still changing.
 * **[node-stats-mcp](https://github.com/coilyco/node-stats-mcp)** - a read-only MCP for Linux and Kubernetes diagnostics, with bounded host introspection.
 * **Homelab infrastructure** - the private infrastructure as code for my hosts and Kubernetes homelab, including Ansible convergence and observability.
 * **Operator context and automation** - the private skill catalogue, fleet inventory, and cross-repository coordination behind my agent environments.

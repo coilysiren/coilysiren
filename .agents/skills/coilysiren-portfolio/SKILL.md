@@ -20,7 +20,7 @@ That rule carries into this file unchanged and is the bound below.
 ## Who
 
 Kai Ase Siren. **She/her, always.** Staff-level platform engineer, ten-plus
-years in, currently Senior Software Engineer at Kapwing. She heads coilyco.
+years in, currently an Infrastructure Engineer. She heads coilyco.
 
 She builds the governed platform layer that lets engineering teams develop,
 ship, and operate agentic systems safely. The work spans infrastructure, context
@@ -39,28 +39,28 @@ umbra, mcp-beaver, and agent-compose. No single one is the flagship.
 
 ### Infrastructure
 
-* **agentic-os** - cross-platform agentic operating layer with dotfiles, skills, guarded tooling, and repo validators. <https://github.com/coilyco-flight-deck/agentic-os>
-* **infrastructure** - infrastructure as code for the hosts and Kubernetes homelab, including Ansible convergence and observability. <https://github.com/coilyco-bridge/infrastructure>
+* **agentic-os** - cross-platform agentic operating layer with dotfiles, skills, guarded tooling, and repo validators. <https://github.com/coilyco/agentic-os>
+* **Homelab infrastructure** - the private infrastructure as code for the hosts and Kubernetes homelab, including Ansible convergence and observability.
 * **Operator context and automation** - the private skill catalogue, fleet inventory, and cross-repository coordination behind her agent environments.
 * **Deploy control plane** - the private Kubernetes declarations for always-on services across the homelab.
 
 ### Agent platform
 
-* **agent-compose** - Compose agent personas and context. Selects a role, its personality meld, the skills it can see, and the tools it gets, then materializes them as plain files. <https://github.com/coilyco-flight-deck/agent-compose>
-* **umbra** - occlusion for agent CLIs and APIs. Declare what an agent may run, and everything you did not name stays unreachable. <https://github.com/coilyco-flight-deck/umbra>
-* **mcp-beaver** - A MCP server generator with a natural flow. Renders one policy file into an MCP server, an HTTP tool API, a widget, and a helm release. <https://github.com/coilyco-flight-deck/mcp-beaver>
+* **agent-compose** - Compose agent personas and context. Selects a role, its personality meld, the skills it can see, and the tools it gets, then materializes them as plain files. Private.
+* **umbra** - occlusion for agent CLIs, APIs, and MCP servers. Declare what an agent may run, and everything you did not name stays unreachable. <https://github.com/coilyco/umbra>
+* **mcp-beaver** - A MCP server generator with a natural flow. Renders one policy file into an MCP server, an HTTP tool API, a widget, and a helm release. <https://github.com/coilyco/mcp-beaver>
 
 ### Product
 
 Where the platform gets exercised against something that has to work for real
 people, and in the games, be fun as well as correct.
 
-* **sirens-echo** - a discord community agent harness, answering only when summoned in a channel it was granted. Home of the Sirens Echo and Sirens Deep agents, in Go. <https://github.com/coilyco-gaming/sirens-echo>
-* **Eco App** - server, jobs, replay, and telemetry for the public Eco community server Kai runs. <https://github.com/coilyco-gaming/eco-app>
-* **Galaxy Gen** - procedural galaxy simulation in Rust and WebAssembly, rendered in the browser. Live at <https://galaxy-gen.coilysiren.me>. <https://github.com/coilyco-gaming/galaxy-gen>
-* **factory-game-v3** - factory and logistics simulation in Rust on Bevy, playable in the browser via WebAssembly. <https://github.com/coilyco-gaming/factory-game-v3>
-* **Eco mods** - game mods and Unity assets for Eco, in C#. <https://github.com/coilyco-gaming/eco-mods>
-* **steam-ops** - Steam MCP and the surrounding mundane Steam tooling, in Python. <https://github.com/coilyco-gaming/steam-ops>
+* **sirens-echo** - a discord community agent harness, answering only when summoned in a channel it was granted. Home of the Sirens Echo and Sirens Deep agents, in Go. <https://github.com/coilyco/sirens-echo>
+* **Eco App** - server, jobs, replay, and telemetry for the public Eco community server Kai runs. <https://github.com/coilyco/eco-app>
+* **Galaxy Gen** - procedural galaxy simulation in Rust and WebAssembly, rendered in the browser. Live at <https://galaxy-gen.coilysiren.me>. <https://github.com/coilyco/galaxy-gen>
+* **factory-game-v3** - factory and logistics simulation in Rust on Bevy, playable in the browser via WebAssembly. <https://github.com/coilyco/factory-game-v3>
+* **Eco mods** - game mods and Unity assets for Eco, in C#. <https://github.com/coilyco/eco-mods>
+* **steam-ops** - Steam MCP and the surrounding mundane Steam tooling, in Python. <https://github.com/coilyco/steam-ops>
 * **Many MCPs** - narrow agent interfaces for personal finance, private feeds, games, browsers, project work, and adjacent systems.
 * **Eco operations and Factorio mods** - private operational inputs behind the community server: cycle prep, configuration, and private mods.
 
@@ -70,11 +70,9 @@ and prove the result.
 
 ## Namespaces
 
-Work splits across three organizations and one personal namespace:
+Work lives in one organization and one personal namespace:
 
-* **coilyco-flight-deck** - public builds: the governed agent stack, the shared developer environment, and coilysiren.me.
-* **coilyco-bridge** - control surfaces: operator-specific context, fleet infrastructure, deploy machinery, and the private coordination surfaces.
-* **coilyco-gaming** - games and game tooling: games, simulations, mods, and game-service tooling.
+* **coilyco** - every build, public and private: the governed agent stack, fleet infrastructure, deploy machinery, and games.
 * **coilysiren** - a personal namespace rather than an organization, holding the GitHub profile repository.
 
 ## Platform
@@ -99,12 +97,14 @@ and MCP.
 
 ## Career
 
-Current role is Senior Software Engineer at Kapwing. Background also includes
+Current role is Infrastructure Engineer. Background also includes
 urfave/cli maintainership, government infrastructure, multi-cloud platforms, and
 engineering management.
 
-* **2025-now** - Kapwing, Senior Software Engineer
-* **2023-2025** - Nava, Principal Infrastructure Engineer
+* **2026-now** - Infrastructure Engineer, current role
+* **2026-now** - coilyco, Platform Engineer, Agent Harnesses
+* **2025-2026** - Senior Software Engineer, agent-facing observability and MCP
+* **2023-2025** - Principal Infrastructure Engineer, government infrastructure
 * **2022-2023** - Textio, Staff Infrastructure Engineer
 * **2021-2022** - EnergyHub, DevOps Engineering Manager
 * **2020-2021** - Bluelink, Senior Backend Engineer
