@@ -1,5 +1,3 @@
 # Presence of this file opts the repo out of all agentic-os fleet
 # management / baseline normalization. Contents are ignored; only
 # existence matters. Remove the file to re-enroll.
-#
-# See agentic-os-kai .agents/skills/tooling-repo-baseline.
