@@ -2,9 +2,4 @@
 # management / baseline normalization. Contents are ignored; only
 # existence matters. Remove the file to re-enroll.
 #
-# Honored by (fail-closed, presence skips, no override):
-#   - agentic-os scripts/apply-agentic-os-hooks.py (managed pre-commit block)
-#   - infrastructure ansible precommit-hooks role (the fleet rollout of same)
-#   - agentic-os-kai scripts/up-to-date.py step 4 (ward / pre-commit wiring)
-#
 # See agentic-os-kai .agents/skills/tooling-repo-baseline.
