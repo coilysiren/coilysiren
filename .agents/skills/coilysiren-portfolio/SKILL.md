@@ -34,8 +34,8 @@ workflows.
 ## Portfolio
 
 Ordered deliberately: infrastructure first, then the agent platform, then the
-products where the whole system gets exercised. The four headline projects are
-umbra, mcp-beaver, housecast, and agent-compose. No single one is the flagship.
+products where the whole system gets exercised. The three headline projects are
+umbra, mcp-beaver, and agent-compose. No single one is the flagship.
 
 ### Infrastructure
 
@@ -47,7 +47,6 @@ umbra, mcp-beaver, housecast, and agent-compose. No single one is the flagship.
 ### Agent platform
 
 * **agent-compose** - Compose agent personas and context. Selects a role, its personality meld, the skills it can see, and the tools it gets, then materializes them as plain files. <https://github.com/coilyco-flight-deck/agent-compose>
-* **housecast** - Agent context, cast from one roster. Change what a role may do and the evaluation that checks it moves with it, in the same commit.
 * **umbra** - occlusion for agent CLIs and APIs. Declare what an agent may run, and everything you did not name stays unreachable. <https://github.com/coilyco-flight-deck/umbra>
 * **mcp-beaver** - A MCP server generator with a natural flow. Renders one policy file into an MCP server, an HTTP tool API, a widget, and a helm release. <https://github.com/coilyco-flight-deck/mcp-beaver>
 
