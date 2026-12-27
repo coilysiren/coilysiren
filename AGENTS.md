@@ -37,4 +37,4 @@ Branch, push, and open a pull request, then merge it yourself once it is green. 
 - [README.md](README.md) - the product.
 - [docs/FEATURES.md](docs/FEATURES.md) - inventory of what ships today.
 
-Cross-reference convention from [coilyco-flight-deck/agentic-os#59](https://github.com/coilyco-flight-deck/agentic-os/issues/59). The README intentionally drops this footer: a profile repo citing its own owner's convention repo read as circular, and this repo is exempt from the convention's enforcement anyway.
+Cross-reference convention from [release.md](https://github.com/coilyco/agentic-os/blob/main/docs/release.md). The README intentionally drops this footer: a profile repo citing its own owner's convention repo read as circular, and this repo is exempt from the convention's enforcement anyway.
