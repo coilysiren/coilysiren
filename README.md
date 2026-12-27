@@ -2,7 +2,7 @@
 
 <img src="https://github.com/coilysiren.png?size=200" width="88" align="right" alt="Kai Ase Siren">
 
-I'm **Kai Ase Siren**, a senior platform engineer, ten-plus years in. I build the policy-bound platform layer that lets engineering teams develop, ship, and operate agentic systems safely. Two open-source projects carry that layer: umbra bounds what an agent can run, and housecast puts what it did in front of a person to grade. The Kubernetes and observability systems underneath come from the day job and the two-site homelab described further down.
+I'm **Kai Ase Siren**, a senior platform engineer, ten-plus years in. I build the policy-bound platform layer that lets engineering teams develop, ship, and operate agentic systems safely. One open-source project carries that layer: umbra bounds what an agent can run. The Kubernetes and observability systems underneath come from the day job and the two-site homelab described further down.
 
 The throughline is developer infrastructure, and agents are its newest consumer. That has meant language-ecosystem tooling at Ruby Together, multi-cloud platforms at Textio, government infrastructure at Nava, and agent-facing observability and MCP surfaces at Kapwing.
 
@@ -14,8 +14,7 @@ Outside work, I run a two-site homelab and a public game server. Both are practi
 
 <table>
 <tr>
-<td width="50%"><a href="https://github.com/coilyco/umbra"><img src="https://coilysiren.me/images/banners/umbra.jpg" alt="umbra - occlusion for agent CLIs and APIs"></a><br><br>A least privilege layer for agent command-line tools and HTTP requests, which stay occluded until a policy file grants them. Arguments are checked before the process starts, any command you did not grant is refused, and every call lands in an append-only audit log. The plan for <a href="https://github.com/coilyco/umbra/blob/main/docs/umbra-v2.md">umbra v2</a> rebuilds it on urfave/cli v4, as v4's first real downstream.</td>
-<td width="50%"><a href="https://github.com/coilyco/housecast"><img src="https://coilysiren.me/images/banners/housecast.jpg" alt="housecast // grade - Human-graded behavior evaluations, for any agent"></a><br><br>Human-graded behavior evaluations, for any agent. You bring the cases and the runner, and housecast puts each answer in front of a person with its target beside it, then records the grade apart from the run that produced it.</td>
+<td><a href="https://github.com/coilyco/umbra"><img src="https://coilysiren.me/images/banners/umbra.jpg" alt="umbra - occlusion for agent CLIs and APIs"></a><br><br>A least privilege layer for agent command-line tools and HTTP requests, which stay occluded until a policy file grants them. Arguments are checked before the process starts, any command you did not grant is refused, and every call lands in an append-only audit log. The plan for <a href="https://github.com/coilyco/umbra/blob/main/docs/umbra-v2.md">umbra v2</a> rebuilds it on urfave/cli v4, as v4's first real downstream.</td>
 </tr>
 </table>
 
