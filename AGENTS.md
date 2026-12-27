@@ -19,7 +19,7 @@ A search map, not a setup script:
 
 - **Workspace layout** - repos on Kai's fleet check out to `~/projects/<owner>/<repo>`, so this repo's canonical home is `~/projects/coilysiren/coilysiren/`. Owner directories (`~/projects/coilysiren/`) are not repos - never clone into one directly.
 - **One host** - GitHub is canonical for every repo, and Forgejo was deleted on 2026-11-01 (COI-3075). Cross-repo issue refs in this repo are full URLs so the host is never ambiguous. A bare `#N` means this repo's tracker, and `<owner>/<repo>#<n>` is an archived Forgejo ref kept in the COI-3075 dump.
-- **Deeper context ships as skills** - on the fleet, search `agentic-os-kai/.agents/skills/` by topic (`writing-bio-surface` holds the Resume sync list, `kai-git-workflow` the git exceptions, `tooling-repo-baseline` the fleet-management machinery behind `.agentic-os-ignore`).
+- **Deeper context ships as skills** - on the fleet, search `agentic-os-kai/.agents/` by topic (`kai-bio-surface` holds the Resume sync list).
 
 ## This repo, specifically
 
