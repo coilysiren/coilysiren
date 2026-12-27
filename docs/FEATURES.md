@@ -28,7 +28,7 @@ renders as the profile landing page at <https://github.com/coilysiren>.
   employment list: the resume is canonical and one click away.
 
 `README.md` is a sync target for the canonical bio introduction, with the sync
-list in the `writing-bio-surface` skill in Kai's private agent context.
+list in the `kai-bio-surface` skill in Kai's private agent context.
 [.agentic-os-ignore](../.agentic-os-ignore) keeps this repo outside fleet
 baseline normalization, so the profile is proofread directly.
 
